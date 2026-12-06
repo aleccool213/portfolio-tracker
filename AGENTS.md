@@ -150,6 +150,11 @@ enough. The preview URL looks like
 `db:prepare` (migrate + seed); a seed validation error shows up as
 `update_failed` in deploy logs, not a build failure.
 
+## Monthly data update
+
+Seeds hold real month-start balances from the "Financial Reports" Google Sheet.
+To add a new month, follow `.claude/skills/monthly-snapshot/SKILL.md`.
+
 ## Taking a screenshot (visual verification)
 
 Handy since this app is mostly used from a phone. Start the server, then:
